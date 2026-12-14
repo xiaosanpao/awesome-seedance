@@ -3,7 +3,6 @@
 A practical guide to writing prompts for **Seedance 2.5** and **Seedance 2.0** AI video models: copy-paste prompt templates, image-to-video tips, start + end frame, multi-reference with `@Image1`, and continuing a video from its last frame.
 
 - **Try the prompts in your browser**: [Seedance 3.0 Studio (`seeddance3.org`)](https://seeddance3.org/)
-- **Full prompt guide with video examples**: [seeddance3.org/prompts](https://seeddance3.org/prompts)
 - **Community showcase with credited prompts**: [seeddance3.org/showcases](https://seeddance3.org/showcases)
 
 > **Unofficial guide.** Seedance 3.0 Studio is an independent AI workspace. It is not affiliated with or endorsed by ByteDance or any model vendor named here. Model names belong to their owners.
@@ -94,7 +93,7 @@ A vast alien desert planet with two suns setting on the horizon, casting long pu
 A person with a backpack walking through a trendy neighborhood street lined with vintage cafes and colorful street art murals. Late afternoon golden hour light casting long shadows, shallow depth of field with bokeh highlights. Tracking shot following from behind, indie film aesthetic
 ```
 
-More templates with finished videos: [seeddance3.org/prompts](https://seeddance3.org/prompts).
+Try these templates in your browser: [Seedance 3.0 Studio](https://seeddance3.org/).
 
 ## Image-to-video: describe motion, not the picture
 
