@@ -3,7 +3,6 @@
 A practical guide to writing prompts for **Seedance 2.5** and **Seedance 2.0** AI video models: copy-paste prompt templates, image-to-video tips, start + end frame, multi-reference with `@Image1`, and continuing a video from its last frame.
 
 - **Try the prompts in your browser**: [Seedance 3.0 Studio (`seeddance3.org`)](https://seeddance3.org/)
-- **Community showcase with credited prompts**: [seeddance3.org/showcases](https://seeddance3.org/showcases)
 
 > **Unofficial guide.** Seedance 3.0 Studio is an independent AI workspace. It is not affiliated with or endorsed by ByteDance or any model vendor named here. Model names belong to their owners.
 
@@ -43,7 +42,7 @@ These are the Seedance models available in [Seedance 3.0 Studio](https://seeddan
 - **Prompt length**: up to 10,000 characters.
 - **Seedance 3** itself is not released yet. Seedance 2.6 and Seedance 3 Pro show as "Coming soon" in the studio.
 
-Plans and credit prices: [seeddance3.org/pricing](https://seeddance3.org/pricing).
+Plans and credit prices: [Seedance 3.0 Studio](https://seeddance3.org/).
 
 ## The prompt formula
 
@@ -164,7 +163,7 @@ No separate field. Describe what you want ("sharp focus, crisp detail") instead 
 Better not. Text-to-video prompts describe the whole scene; image-to-video prompts should describe only motion.
 
 **Where can I see real results with their prompts?**
-[seeddance3.org/showcases](https://seeddance3.org/showcases): community videos shown with credit to their creators.
+[Seedance 3.0 Studio](https://seeddance3.org/): community videos shown with credit to their creators.
 
 ## License
 
